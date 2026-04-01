@@ -1,0 +1,243 @@
+{
+  "running": true,
+  "last_action": "NEXT SLIDE \u2713",
+  "last_action_time": "2026-04-01 11:29:42.864",
+  "total_next": 43,
+  "total_prev": 21,
+  "session_start": "2026-04-01T10:49:01.384860",
+  "double_click_ms": 650,
+  "debounce_ms": 80,
+  "timestamp": "2026-04-01T11:32:39.280457",
+  "recent_events": [
+    {
+      "timestamp": "2026-04-01 11:21:50.767",
+      "timestamp_ms": 1775022710767,
+      "key": "\u23e9 earbud single click",
+      "action": "NEXT SLIDE \u2713",
+      "type": "next",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:21:52.517",
+      "timestamp_ms": 1775022712517,
+      "key": "media_next (earbud double-click)",
+      "action": "PREVIOUS SLIDE via track key"
+    },
+    {
+      "timestamp": "2026-04-01 11:21:52.566",
+      "timestamp_ms": 1775022712566,
+      "key": "\u23ea earbud double click",
+      "action": "PREVIOUS SLIDE \u2713",
+      "type": "prev",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:22:28.063",
+      "timestamp_ms": 1775022748063,
+      "key": "media_next (earbud double-click)",
+      "action": "PREVIOUS SLIDE via track key"
+    },
+    {
+      "timestamp": "2026-04-01 11:22:28.089",
+      "timestamp_ms": 1775022748089,
+      "key": "\u23ea earbud double click",
+      "action": "PREVIOUS SLIDE \u2713",
+      "type": "prev",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:22:32.342",
+      "timestamp_ms": 1775022752342,
+      "key": "media_play_pause",
+      "action": "",
+      "raw_press": true,
+      "press_epoch_ms": 1775022752342
+    },
+    {
+      "timestamp": "2026-04-01 11:22:33.084",
+      "timestamp_ms": 1775022753084,
+      "key": "\u23e9 earbud single click",
+      "action": "NEXT SLIDE \u2713",
+      "type": "next",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:23:18.790",
+      "timestamp_ms": 1775022798790,
+      "key": "media_play_pause",
+      "action": "",
+      "raw_press": true,
+      "press_epoch_ms": 1775022798790
+    },
+    {
+      "timestamp": "2026-04-01 11:23:19.610",
+      "timestamp_ms": 1775022799610,
+      "key": "\u23e9 earbud single click",
+      "action": "NEXT SLIDE \u2713",
+      "type": "next",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:24:25.799",
+      "timestamp_ms": 1775022865799,
+      "key": "media_play_pause",
+      "action": "",
+      "raw_press": true,
+      "press_epoch_ms": 1775022865799
+    },
+    {
+      "timestamp": "2026-04-01 11:24:26.559",
+      "timestamp_ms": 1775022866559,
+      "key": "\u23e9 earbud single click",
+      "action": "NEXT SLIDE \u2713",
+      "type": "next",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:24:44.256",
+      "timestamp_ms": 1775022884256,
+      "key": "media_play_pause",
+      "action": "",
+      "raw_press": true,
+      "press_epoch_ms": 1775022884256
+    },
+    {
+      "timestamp": "2026-04-01 11:24:45.686",
+      "timestamp_ms": 1775022885686,
+      "key": "\u23e9 earbud single click",
+      "action": "NEXT SLIDE \u2713",
+      "type": "next",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:24:47.325",
+      "timestamp_ms": 1775022887325,
+      "key": "media_play_pause",
+      "action": "",
+      "raw_press": true,
+      "press_epoch_ms": 1775022887325
+    },
+    {
+      "timestamp": "2026-04-01 11:24:48.087",
+      "timestamp_ms": 1775022888087,
+      "key": "\u23e9 earbud single click",
+      "action": "NEXT SLIDE \u2713",
+      "type": "next",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:25:18.037",
+      "timestamp_ms": 1775022918037,
+      "key": "media_play_pause",
+      "action": "",
+      "raw_press": true,
+      "press_epoch_ms": 1775022918037
+    },
+    {
+      "timestamp": "2026-04-01 11:25:18.730",
+      "timestamp_ms": 1775022918730,
+      "key": "\u23e9 earbud single click",
+      "action": "NEXT SLIDE \u2713",
+      "type": "next",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:26:26.688",
+      "timestamp_ms": 1775022986688,
+      "key": "media_play_pause",
+      "action": "",
+      "raw_press": true,
+      "press_epoch_ms": 1775022986688
+    },
+    {
+      "timestamp": "2026-04-01 11:26:27.396",
+      "timestamp_ms": 1775022987396,
+      "key": "\u23e9 earbud single click",
+      "action": "NEXT SLIDE \u2713",
+      "type": "next",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:26:29.668",
+      "timestamp_ms": 1775022989668,
+      "key": "media_next (earbud double-click)",
+      "action": "PREVIOUS SLIDE via track key"
+    },
+    {
+      "timestamp": "2026-04-01 11:26:29.903",
+      "timestamp_ms": 1775022989903,
+      "key": "\u23ea earbud double click",
+      "action": "PREVIOUS SLIDE \u2713",
+      "type": "prev",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:26:40.085",
+      "timestamp_ms": 1775023000085,
+      "key": "media_play_pause",
+      "action": "",
+      "raw_press": true,
+      "press_epoch_ms": 1775023000085
+    },
+    {
+      "timestamp": "2026-04-01 11:26:40.827",
+      "timestamp_ms": 1775023000827,
+      "key": "\u23e9 earbud single click",
+      "action": "NEXT SLIDE \u2713",
+      "type": "next",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:27:22.061",
+      "timestamp_ms": 1775023042061,
+      "key": "media_play_pause",
+      "action": "",
+      "raw_press": true,
+      "press_epoch_ms": 1775023042061
+    },
+    {
+      "timestamp": "2026-04-01 11:27:22.753",
+      "timestamp_ms": 1775023042753,
+      "key": "\u23e9 earbud single click",
+      "action": "NEXT SLIDE \u2713",
+      "type": "next",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:27:26.142",
+      "timestamp_ms": 1775023046142,
+      "key": "media_next (earbud double-click)",
+      "action": "PREVIOUS SLIDE via track key"
+    },
+    {
+      "timestamp": "2026-04-01 11:27:26.199",
+      "timestamp_ms": 1775023046199,
+      "key": "\u23ea earbud double click",
+      "action": "PREVIOUS SLIDE \u2713",
+      "type": "prev",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:29:42.088",
+      "timestamp_ms": 1775023182088,
+      "key": "media_play_pause",
+      "action": "",
+      "raw_press": true,
+      "press_epoch_ms": 1775023182088
+    },
+    {
+      "timestamp": "2026-04-01 11:29:42.864",
+      "timestamp_ms": 1775023182864,
+      "key": "\u23e9 earbud single click",
+      "action": "NEXT SLIDE \u2713",
+      "type": "next",
+      "success": true
+    },
+    {
+      "timestamp": "2026-04-01 11:32:39.279",
+      "timestamp_ms": 1775023359279,
+      "key": "special:esc",
+      "action": ""
+    }
+  ]
+}

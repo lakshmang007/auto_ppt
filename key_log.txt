@@ -1,0 +1,714 @@
+
+=================================================================
+  Session started: 2026-03-31 19:54:12
+  Double-click threshold: 400ms
+  Debounce: 80ms
+=================================================================
+[2026-03-31 19:54:41.742]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 19:54:42.155]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:54:46.135]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 19:54:46.561]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:54:52.642]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 19:54:53.060]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:55:11.016]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 19:55:11.434]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:56:43.791]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 19:56:44.209]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:56:50.777]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 19:56:51.189]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:57:16.784]  KEY: special:ctrl_l                       ACTION: 
+[2026-03-31 19:59:11.459]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 19:59:11.870]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:59:20.246]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 19:59:20.662]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:59:32.349]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 19:59:32.771]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:59:40.566]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 19:59:40.982]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:59:44.345]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 19:59:44.351]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:59:46.898]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 19:59:46.902]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:59:52.220]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 19:59:52.226]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 19:59:54.104]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 19:59:54.109]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:00:13.000]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:00:13.427]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:19.825]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:00:20.245]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:23.657]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:00:24.077]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:27.706]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:00:28.125]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:30.139]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:00:30.152]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:31.547]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:00:31.562]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:32.708]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:00:32.728]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:33.684]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:00:33.701]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:34.677]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:00:34.693]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:35.606]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:00:35.624]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:36.564]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:00:36.582]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:40.305]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:00:40.734]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:42.992]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:00:43.418]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:45.367]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:00:45.396]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:00:54.776]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:00:55.872]  KEY: special:space                        ACTION: 
+[2026-03-31 20:00:56.248]  KEY: special:space                        ACTION: 
+[2026-03-31 20:00:58.392]  KEY: special:space                        ACTION: 
+[2026-03-31 20:00:59.304]  KEY: special:space                        ACTION: 
+[2026-03-31 20:00:59.993]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:00.304]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:01.304]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:03.168]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:04.456]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:09.760]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:12.056]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:12.440]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:13.432]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:14.520]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:14.960]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:15.568]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:16.760]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:01:16.944]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:01:17.393]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:18.752]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:19.096]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:20.400]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:22.328]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:24.120]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:25.352]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:26.185]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:26.623]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:28.168]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:30.360]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:31.247]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:33.816]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:01:35.736]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:36.512]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:43.833]  KEY: special:space                        ACTION: 
+[2026-03-31 20:01:46.960]  KEY: special:enter                        ACTION: 
+[2026-03-31 20:01:55.278]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:01:55.698]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:01:56.563]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:01:56.581]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:01:57.915]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:01:57.934]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:02:00.489]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:02:00.503]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:02:02.028]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:02:02.044]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:02:03.152]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:02:03.169]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:02:04.046]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:02:04.065]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:02:04.958]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:02:04.974]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:02:06.348]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:02:06.363]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:02:07.518]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:02:07.536]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:02:13.117]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:02:13.132]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:02:14.078]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:02:14.098]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:02:15.087]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:02:15.097]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:02:16.452]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:02:16.481]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+
+=================================================================
+  Session started: 2026-03-31 20:03:42
+  Double-click threshold: 650ms
+  Debounce: 80ms
+=================================================================
+[2026-03-31 20:04:03.759]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:04:03.764]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:04:03.769]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:04:06.658]  KEY: media_next                           ACTION: Direct: Next Track key
+ key
+[2026-03-31 20:04:06.663]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:04:06.663]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:04:09.139]  KEY: media_next                           ACTION: Direct: Next Track key
+ key
+[2026-03-31 20:04:09.144]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:04:09.144]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:04:24.785]  KEY: media_next                           ACTION: Direct: Next Track key
+ key
+[2026-03-31 20:04:24.790]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:04:24.791]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:04:28.129]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:04:28.557]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:28.807]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:32.988]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:04:33.404]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:33.653]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:35.678]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:04:35.702]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:04:35.716]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:37.897]  KEY: media_next                           ACTION: Direct: Next Track key
+ key
+[2026-03-31 20:04:37.918]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:37.918]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:04:39.468]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:04:39.468]  KEY: media_next                           ACTION: Direct: Next Track key
+[2026-03-31 20:04:39.492]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:04:39.493]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:40.529]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:04:40.548]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:04:40.554]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:45.094]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:04:45.512]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:45.776]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:49.738]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:04:50.150]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:50.407]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:53.573]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:04:53.594]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+��
+[2026-03-31 20:04:56.347]  KEY: media_next                           ACTION: Direct: Next Track key
+ key
+[2026-03-31 20:04:56.371]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:04:58.287]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:04:58.303]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:04:58.309]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:59.165]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:04:59.586]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:59.752]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:04:59.773]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:04:59.780]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:04:59.843]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:05:03.976]  KEY: media_previous                       ACTION: Direct: Prev Track key
+
+[2026-03-31 20:05:04.002]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:05:04.001]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:05:05.678]  KEY: media_previous                       ACTION: NEXT SLIDE via track key
+[2026-03-31 20:05:05.702]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:05:05.702]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:05:07.036]  KEY: media_previous                       ACTION: NEXT SLIDE via track key
+[2026-03-31 20:05:07.064]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:05:07.994]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:05:08.022]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:05:08.023]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:05:10.774]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:05:10.799]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+��
+[2026-03-31 20:05:11.647]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:05:12.069]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:05:12.320]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:05:17.069]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:05:17.069]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:05:17.484]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:05:17.765]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:05:24.280]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:05:24.440]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:05:24.440]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:05:24.567]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:05:25.608]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:27.352]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:27.904]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:30.552]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:32.647]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:05:33.031]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:33.392]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:34.824]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:34.824]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:36.743]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:36.743]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:37.591]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:38.032]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:39.440]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:40.287]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:05:41.073]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:43.264]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:43.264]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:44.527]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:45.231]  KEY: special:space                        ACTION: 
+[2026-03-31 20:05:46.736]  KEY: special:enter                        ACTION: 
+[2026-03-31 20:07:11.298]  KEY: media_next                           ACTION: Direct: Next Track key
+ key
+[2026-03-31 20:07:11.304]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:07:11.557]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:07:11.563]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:07:11.563]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:07:17.206]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:07:17.613]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:07:17.875]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:07:20.366]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:07:20.781]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:07:21.031]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+
+=================================================================
+  Session started: 2026-03-31 20:08:14
+  Double-click threshold: 650ms
+  Debounce: 80ms
+=================================================================
+[2026-03-31 20:08:38.931]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:08:39.595]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:08:42.837]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:08:43.498]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:08:46.515]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:08:46.520]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:08:48.977]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:08:48.983]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:08:50.247]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:08:50.916]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:08:58.358]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:08:59.024]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:09:01.010]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:09:01.016]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:09:02.413]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:09:02.419]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:09:03.802]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:09:03.808]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:09:07.737]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:09:08.402]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:09:11.735]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:09:12.396]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:09:16.957]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:09:17.624]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:09:20.117]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:09:20.782]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:09:24.779]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:09:25.447]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:09:30.506]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:09:31.168]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:09:34.030]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:09:34.034]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:09:35.648]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:09:35.653]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:09:37.974]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:09:37.979]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:09:48.939]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:09:49.612]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:09:54.055]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:09:54.737]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:09:56.570]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:09:56.584]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:10:01.001]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:01.680]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:10:06.988]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:07.664]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:10:13.719]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:14.393]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:10:21.456]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:22.134]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:10:27.084]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:27.765]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:10:34.346]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:35.028]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:10:40.880]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:41.554]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:10:42.524]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:10:42.547]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:10:43.801]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:10:43.817]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:10:44.818]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:10:44.838]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:10:46.866]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:47.546]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:10:49.235]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:49.913]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:10:51.595]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:52.274]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:10:53.415]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:10:53.434]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:10:55.572]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:56.238]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:10:58.031]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:10:58.696]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:00.234]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:00.904]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:13.269]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:11:13.291]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:11:14.560]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:11:14.575]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:11:15.582]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:11:15.603]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:11:16.658]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:11:16.672]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:11:17.537]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:11:17.554]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:11:18.457]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:11:18.470]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:11:19.387]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:11:19.408]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:11:20.313]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:11:20.331]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:11:21.222]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:11:21.241]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:11:22.147]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:11:22.157]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:11:23.109]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:11:23.117]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:11:25.031]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:25.705]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:27.137]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:27.816]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:29.001]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:29.683]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:30.842]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:31.509]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:34.668]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:35.342]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:36.763]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:37.439]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:38.896]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:39.577]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:40.918]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:41.598]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:43.025]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:43.694]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:44.911]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:45.590]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:46.816]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:47.492]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:48.726]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:49.402]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:52.897]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:53.567]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:11:56.216]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:11:56.907]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:12:38.239]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:12:38.367]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:12:38.775]  KEY: special:space                        ACTION: 
+[2026-03-31 20:12:39.127]  KEY: special:space                        ACTION: 
+[2026-03-31 20:12:39.615]  KEY: special:space                        ACTION: 
+[2026-03-31 20:12:40.679]  KEY: special:space                        ACTION: 
+[2026-03-31 20:12:41.023]  KEY: special:space                        ACTION: 
+[2026-03-31 20:12:41.871]  KEY: special:space                        ACTION: 
+[2026-03-31 20:12:42.559]  KEY: special:space                        ACTION: 
+[2026-03-31 20:12:43.975]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:12:44.119]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:12:44.447]  KEY: special:backspace                    ACTION: 
+[2026-03-31 20:12:46.551]  KEY: special:space                        ACTION: 
+[2026-03-31 20:12:47.143]  KEY: special:enter                        ACTION: 
+[2026-03-31 20:14:02.613]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:14:03.283]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:14:05.169]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:14:05.174]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:14:06.547]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:14:06.551]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:14:08.116]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:14:08.121]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:14:23.079]  KEY: special:space                        ACTION: 
+[2026-03-31 20:14:25.639]  KEY: special:enter                        ACTION: 
+[2026-03-31 20:14:29.663]  KEY: special:ctrl_l                       ACTION: 
+[2026-03-31 20:14:31.895]  KEY: special:ctrl_l                       ACTION: 
+[2026-03-31 20:14:32.400]  KEY: special:ctrl_l                       ACTION: 
+[2026-03-31 20:14:32.432]  KEY: special:ctrl_l                       ACTION: 
+[2026-03-31 20:14:32.463]  KEY: special:ctrl_l                       ACTION: 
+[2026-03-31 20:14:32.495]  KEY: special:ctrl_l                       ACTION: 
+[2026-03-31 20:14:32.541]  KEY: special:ctrl_l                       ACTION: 
+[2026-03-31 20:14:39.347]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:14:40.007]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:14:42.954]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:14:42.962]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:14:45.327]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:14:45.334]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+
+=================================================================
+  Session started: 2026-03-31 20:17:12
+  Double-click threshold: 650ms
+  Debounce: 80ms
+=================================================================
+[2026-03-31 20:17:24.934]  KEY: special:space                        ACTION: 
+[2026-03-31 20:17:28.246]  KEY: special:enter                        ACTION: 
+[2026-03-31 20:17:39.782]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:17:39.784]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:17:42.416]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:17:43.073]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:17:47.111]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:17:47.774]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-03-31 20:17:49.897]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:17:49.899]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:17:53.534]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:17:53.535]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:18:06.780]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:18:06.798]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE (no slideshow)
+[2026-03-31 20:18:13.298]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:13.972]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:16.038]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:16.715]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:17.893]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:18.568]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:19.560]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:18:19.582]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:18:20.680]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:18:20.693]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:18:22.305]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:22.978]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:24.587]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:25.255]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:26.817]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:27.490]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:28.958]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:29.636]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:31.875]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:32.552]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:34.619]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:18:34.635]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:18:35.817]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:18:35.836]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:18:36.750]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:18:36.766]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:18:38.028]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:38.697]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:44.987]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:45.653]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:48.734]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:49.410]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:53.525]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:54.201]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:56.328]  KEY: media_play_pause                     ACTION: 
+[2026-03-31 20:18:57.005]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-03-31 20:18:58.027]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:18:58.047]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:19:12.781]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:19:12.794]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:19:13.983]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:19:14.003]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:19:15.271]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-03-31 20:19:15.287]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-03-31 20:19:24.191]  KEY: special:esc                          ACTION: 
+
+=================================================================
+  Session started: 2026-04-01 06:48:39
+  Double-click threshold: 650ms
+  Debounce: 80ms
+=================================================================
+[2026-04-01 06:48:43.570]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:49:14.003]  KEY: special:cmd                          ACTION: 
+[2026-04-01 06:49:44.443]  KEY: special:esc                          ACTION: 
+[2026-04-01 06:50:09.531]  KEY: special:esc                          ACTION: 
+[2026-04-01 06:50:29.523]  KEY: special:esc                          ACTION: 
+[2026-04-01 06:50:50.643]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:50:54.363]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:50:55.475]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:50:56.147]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:50:57.635]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:50:59.491]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:51:00.019]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:51:00.315]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:51:01.763]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:51:04.299]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:51:06.211]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:51:16.435]  KEY: special:ctrl_l                       ACTION: 
+
+=================================================================
+  Session started: 2026-04-01 06:51:33
+  Double-click threshold: 650ms
+  Debounce: 80ms
+=================================================================
+[2026-04-01 06:51:42.907]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:51:45.611]  KEY: special:enter                        ACTION: 
+[2026-04-01 06:51:48.811]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 06:51:58.510]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:51:59.176]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-04-01 06:52:04.013]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:52:04.670]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-04-01 06:52:12.064]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:52:12.730]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:52:18.210]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:52:18.888]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:52:23.745]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:52:24.429]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:53:07.011]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:53:07.698]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:53:09.283]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:53:09.975]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:53:52.535]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:53:53.210]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:55:19.422]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:55:20.096]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:55:22.307]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 06:55:22.332]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 06:55:23.633]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:55:24.318]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:55:26.872]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:55:27.546]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:55:28.783]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:55:29.456]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:55:50.011]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 06:55:50.021]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 06:55:51.548]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:55:52.222]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:55:53.974]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:55:54.649]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 06:55:56.217]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 06:55:56.904]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+
+=================================================================
+  Session started: 2026-04-01 10:48:00
+  Double-click threshold: 650ms
+  Debounce: 80ms
+=================================================================
+[2026-04-01 10:48:06.994]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 10:48:08.482]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 10:48:09.853]  KEY: special:enter                        ACTION: 
+[2026-04-01 10:48:18.049]  KEY: special:up                           ACTION: 
+[2026-04-01 10:48:18.775]  KEY: special:enter                        ACTION: 
+
+=================================================================
+  Session started: 2026-04-01 10:49:01
+  Double-click threshold: 650ms
+  Debounce: 80ms
+=================================================================
+[2026-04-01 10:49:06.817]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 10:49:08.193]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 10:49:08.963]  KEY: special:enter                        ACTION: 
+[2026-04-01 10:49:11.289]  KEY: special:ctrl_l                       ACTION: 
+[2026-04-01 10:49:29.902]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:49:30.569]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-04-01 10:49:49.337]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:49:50.000]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-04-01 10:49:59.564]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:50:00.225]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-04-01 10:50:39.020]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:50:39.710]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:50:39.948]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:50:40.626]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:50:42.967]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:50:43.676]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:50:48.114]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:50:49.343]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:50:51.243]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:50:51.941]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:50:54.125]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:50:55.592]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:50:56.512]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 10:50:56.575]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 10:50:58.355]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:50:59.039]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:51:03.092]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:51:03.972]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:51:05.733]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 10:51:05.772]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 10:51:07.985]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:51:08.687]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:51:11.818]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:51:12.503]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:51:14.373]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:51:15.051]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:51:16.752]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 10:51:16.768]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 10:51:17.882]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:51:18.551]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:51:19.838]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 10:51:19.867]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 10:51:20.592]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:51:21.266]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:51:22.141]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 10:51:22.168]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 10:51:23.041]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 10:51:23.067]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 10:51:24.000]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 10:51:24.034]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 10:51:25.670]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:51:26.366]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:51:27.805]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:51:28.516]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:51:29.714]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:51:30.397]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:51:31.493]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:51:32.172]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:51:33.198]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:51:33.929]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 10:52:36.818]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:52:37.489]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-04-01 10:52:39.772]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 10:52:40.446]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE (no slideshow)
+[2026-04-01 10:55:43.870]  KEY: special:enter                        ACTION: 
+[2026-04-01 10:56:04.469]  KEY: special:down                         ACTION: 
+[2026-04-01 10:56:10.826]  KEY: special:up                           ACTION: 
+[2026-04-01 10:56:11.193]  KEY: special:down                         ACTION: 
+[2026-04-01 10:56:13.314]  KEY: special:up                           ACTION: 
+[2026-04-01 10:56:13.783]  KEY: special:down                         ACTION: 
+[2026-04-01 10:56:25.064]  KEY: special:up                           ACTION: 
+[2026-04-01 10:56:42.063]  KEY: special:down                         ACTION: 
+[2026-04-01 10:56:42.621]  KEY: special:down                         ACTION: 
+[2026-04-01 10:56:45.907]  KEY: special:down                         ACTION: 
+[2026-04-01 10:56:46.606]  KEY: special:up                           ACTION: 
+[2026-04-01 11:04:36.597]  KEY: special:enter                        ACTION: 
+[2026-04-01 11:05:02.267]  KEY: special:cmd                          ACTION: 
+[2026-04-01 11:06:34.386]  KEY: special:enter                        ACTION: 
+[2026-04-01 11:06:54.089]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:06:54.779]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:07:04.946]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:07:05.633]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:07:07.085]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:07:07.126]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:07:08.283]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:07:08.341]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:08:03.703]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:08:04.395]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:08:05.942]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:08:06.661]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:08:07.933]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:08:07.961]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:08:09.107]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:08:09.144]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:13:18.955]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:13:19.648]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:13:21.061]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:13:21.299]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:20:09.662]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:20:10.347]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:20:11.578]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:20:11.630]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:20:48.506]  KEY: special:cmd                          ACTION: 
+[2026-04-01 11:20:58.537]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:20:58.555]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:21:00.851]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:21:01.578]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:21:04.380]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:21:05.094]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:21:06.895]  KEY: special:cmd                          ACTION: 
+[2026-04-01 11:21:12.074]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:21:12.910]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:21:14.240]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:21:15.142]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:21:16.923]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:21:16.974]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:21:17.938]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:21:17.973]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:21:50.060]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:21:50.767]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:21:52.517]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:21:52.566]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:22:28.063]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:22:28.089]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:22:32.342]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:22:33.084]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:23:18.790]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:23:19.610]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:24:25.799]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:24:26.559]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:24:44.256]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:24:45.686]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:24:47.325]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:24:48.087]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:25:18.037]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:25:18.730]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:26:26.688]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:26:27.396]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:26:29.668]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:26:29.903]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:26:40.085]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:26:40.827]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:27:22.061]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:27:22.753]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:27:26.142]  KEY: media_next (earbud double-click)     ACTION: PREVIOUS SLIDE via track key
+[2026-04-01 11:27:26.199]  KEY: ⏪ earbud double click                ACTION: PREVIOUS SLIDE ✓
+[2026-04-01 11:29:42.088]  KEY: media_play_pause                     ACTION: 
+[2026-04-01 11:29:42.864]  KEY: ⏩ earbud single click                ACTION: NEXT SLIDE ✓
+[2026-04-01 11:32:39.279]  KEY: special:esc                          ACTION: 

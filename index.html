@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoPPT – Bluetooth Earbud Slide Controller</title>
+  <meta name="description" content="Control PowerPoint slides with Bluetooth earbud clicks. Single click for next slide, double click for previous." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #08090d;
+      --bg2:       #0e1017;
+      --surface:   #13151e;
+      --card:      #181b28;
+      --card-hi:   #1e2236;
+      --border:    rgba(255,255,255,0.06);
+      --border-hi: rgba(255,255,255,0.12);
+      --accent:    #8b5cf6;
+      --accent-l:  #a78bfa;
+      --cyan:      #22d3ee;
+      --cyan-d:    #06b6d4;
+      --emerald:   #34d399;
+      --rose:      #fb7185;
+      --amber:     #fbbf24;
+      --text:      #f0f1f5;
+      --text2:     #c4c7d4;
+      --muted:     #6b7294;
+      --glow-v:    rgba(139,92,246,0.35);
+      --glow-c:    rgba(34,211,238,0.25);
+      --radius:    16px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ═══ Ambient Background ═══ */
+    .ambient {
+      position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden;
+    }
+    .ambient::before {
+      content: '';
+      position: absolute;
+      width: 800px; height: 800px;
+      top: -300px; left: 50%;
+      transform: translateX(-50%);
+      background: radial-gradient(circle, rgba(139,92,246,0.12) 0%, transparent 70%);
+      animation: ambient-pulse 8s ease-in-out infinite;
+    }
+    .ambient::after {
+      content: '';
+      position: absolute;
+      width: 600px; height: 600px;
+      bottom: -200px; right: -100px;
+      background: radial-gradient(circle, rgba(34,211,238,0.06) 0%, transparent 70%);
+      animation: ambient-pulse 10s ease-in-out 3s infinite;
+    }
+    @keyframes ambient-pulse {
+      0%, 100% { opacity: 0.6; transform: translateX(-50%) scale(1); }
+      50%      { opacity: 1;   transform: translateX(-50%) scale(1.2); }
+    }
+
+    /* ═══ Layout ═══ */
+    .app {
+      position: relative; z-index: 1;
+      width: 100%; max-width: 1040px;
+      margin: 0 auto;
+      padding: 28px 20px 60px;
+    }
+
+    /* ═══ Header ═══ */
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 14px;
+      margin-bottom: 28px;
+    }
+    .logo { display: flex; align-items: center; gap: 14px; }
+    .logo-icon {
+      width: 48px; height: 48px; border-radius: 14px;
+      background: linear-gradient(135deg, var(--accent), #6d28d9);
+      display: grid; place-items: center;
+      font-size: 24px;
+      box-shadow: 0 4px 24px var(--glow-v), inset 0 1px 0 rgba(255,255,255,0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .logo-icon:hover { transform: scale(1.08) rotate(-3deg); box-shadow: 0 6px 32px var(--glow-v); }
+    .brand { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.8px; }
+    .brand span { background: linear-gradient(135deg, var(--accent-l), var(--cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .brand-sub { font-size: 0.7rem; color: var(--muted); font-weight: 500; letter-spacing: 0.5px; text-transform: uppercase; margin-top: 1px; }
+
+    .badges { display: flex; gap: 8px; flex-wrap: wrap; }
+    .badge {
+      display: flex; align-items: center; gap: 8px;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 999px; padding: 7px 16px;
+      font-size: 0.76rem; font-weight: 600;
+      backdrop-filter: blur(12px);
+      transition: all 0.3s;
+    }
+    .badge-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--muted); flex-shrink: 0;
+      transition: background 0.3s, box-shadow 0.3s;
+    }
+    .badge.ok   .badge-dot { background: var(--emerald); box-shadow: 0 0 8px rgba(52,211,153,0.6); animation: pulse-dot 2s infinite; }
+    .badge.warn .badge-dot { background: var(--amber);   box-shadow: 0 0 8px rgba(251,191,36,0.5); }
+    .badge.err  .badge-dot { background: var(--rose);    animation: none; }
+    .badge.on   .badge-dot { background: var(--cyan);    box-shadow: 0 0 8px rgba(34,211,238,0.5); animation: pulse-dot 2s infinite; }
+
+    @keyframes pulse-dot {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(52,211,153,0.5); }
+      50%      { box-shadow: 0 0 0 6px rgba(52,211,153,0); }
+    }
+
+    /* ═══ Earbud Guide Card ═══ */
+    .guide-card {
+      background: linear-gradient(135deg, rgba(139,92,246,0.07), rgba(34,211,238,0.04));
+      border: 1px solid rgba(139,92,246,0.2);
+      border-radius: var(--radius); padding: 20px 24px;
+      margin-bottom: 20px;
+      display: flex; align-items: flex-start; gap: 16px;
+      flex-wrap: wrap;
+    }
+    .guide-icon { font-size: 2.2rem; line-height: 1; }
+    .guide-body h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 10px; }
+    .guide-body h3 code {
+      background: rgba(139,92,246,0.15); color: var(--accent-l);
+      padding: 2px 8px; border-radius: 6px; font-size: 0.78rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .guide-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      font-size: 0.76rem; font-weight: 600;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+      transition: transform 0.2s, background 0.2s;
+    }
+    .pill:hover { transform: translateY(-1px); background: rgba(255,255,255,0.07); }
+    .pill.p-next { border-color: rgba(139,92,246,0.35); color: var(--accent-l); }
+    .pill.p-prev { border-color: rgba(34,211,238,0.35); color: var(--cyan); }
+
+    /* ═══ Demo Banner ═══ */
+    .demo-bar {
+      display: none; align-items: center; gap: 10px;
+      background: rgba(251,191,36,0.06); border: 1px solid rgba(251,191,36,0.2);
+      border-radius: 12px; padding: 10px 18px;
+      font-size: 0.8rem; color: var(--amber); margin-bottom: 16px;
+    }
+    .demo-bar.show { display: flex; }
+
+    /* ═══ Presentation Info ═══ */
+    .pres-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 20px 26px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; margin-bottom: 8px;
+      transition: border-color 0.3s;
+    }
+    .pres-card:hover { border-color: var(--border-hi); }
+    .pres-name {
+      font-size: 1.05rem; font-weight: 700;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 65%;
+    }
+    .pres-sub { font-size: 0.72rem; color: var(--muted); font-weight: 400; margin-top: 3px; }
+    .slide-num { text-align: right; }
+    .slide-current {
+      font-size: 2.8rem; font-weight: 900; line-height: 1;
+      background: linear-gradient(135deg, var(--accent-l), var(--cyan));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .slide-total { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
+
+    /* ═══ Progress Bar ═══ */
+    .progress-track {
+      width: 100%; height: 4px;
+      background: var(--surface); border-radius: 4px;
+      margin-bottom: 24px; overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%; width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--cyan));
+      border-radius: 4px;
+      transition: width 0.5s cubic-bezier(0.25,0.8,0.25,1);
+      box-shadow: 0 0 12px var(--glow-v);
+    }
+
+    /* ═══ Slide Strip ═══ */
+    .slide-strip {
+      display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 8px;
+      margin-bottom: 24px;
+      scrollbar-width: thin; scrollbar-color: var(--border) transparent;
+    }
+    .s-thumb {
+      flex: 0 0 52px; height: 36px;
+      border-radius: 8px; border: 2px solid transparent;
+      background: rgba(255,255,255,0.04);
+      display: grid; place-items: center;
+      font-size: 0.72rem; font-weight: 700; color: var(--muted);
+      cursor: pointer; transition: all 0.2s;
+    }
+    .s-thumb:hover { background: rgba(255,255,255,0.08); color: var(--text2); }
+    .s-thumb.active {
+      border-color: var(--accent);
+      background: rgba(139,92,246,0.12);
+      color: var(--accent-l);
+      box-shadow: 0 0 12px rgba(139,92,246,0.2);
+    }
+
+    /* ═══ Main Buttons ═══ */
+    .btn-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 14px; margin-bottom: 16px;
+    }
+    .big-btn {
+      position: relative;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 8px; padding: 36px 20px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem; font-weight: 700;
+      cursor: pointer;
+      overflow: hidden; user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      transition: all 0.25s cubic-bezier(0.25,0.8,0.25,1);
+    }
+    .big-btn::after {
+      content: ''; position: absolute; inset: 0;
+      opacity: 0; transition: opacity 0.25s;
+      pointer-events: none;
+    }
+    .big-btn:hover { transform: translateY(-3px); border-color: var(--border-hi); }
+    .big-btn:active { transform: scale(0.97) translateY(0); }
+    .big-btn:active::after { opacity: 1; }
+
+    .big-btn .b-icon { font-size: 3rem; line-height: 1; transition: transform 0.25s; }
+    .big-btn:hover .b-icon { transform: scale(1.12); }
+    .big-btn .b-sub  { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
+    .big-btn .b-kbd  {
+      position: absolute; top: 12px; right: 14px;
+      font-size: 0.65rem; color: var(--muted);
+      background: rgba(255,255,255,0.05); border-radius: 6px; padding: 2px 8px;
+    }
+    .big-btn .b-earbud {
+      font-size: 0.72rem;
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      border-radius: 8px; padding: 4px 12px;
+      color: var(--muted); margin-top: 4px;
+    }
+
+    /* Prev button */
+    .btn-prev {
+      background: linear-gradient(145deg, #181b28, #161929);
+    }
+    .btn-prev::after {
+      background: radial-gradient(ellipse at center, rgba(34,211,238,0.1), transparent 70%);
+    }
+    .btn-prev:hover {
+      box-shadow: 0 8px 36px rgba(34,211,238,0.12), 0 0 0 1px rgba(34,211,238,0.2);
+    }
+    .btn-prev .b-icon { color: var(--cyan); }
+
+    /* Next button */
+    .btn-next {
+      background: linear-gradient(145deg, #181b28, #181329);
+    }
+    .btn-next::after {
+      background: radial-gradient(ellipse at center, rgba(139,92,246,0.12), transparent 70%);
+    }
+    .btn-next:hover {
+      box-shadow: 0 8px 36px rgba(139,92,246,0.15), 0 0 0 1px rgba(139,92,246,0.25);
+    }
+    .btn-next .b-icon { color: var(--accent-l); }
+
+    /* Flash animation */
+    @keyframes flash-next { 0% { box-shadow: 0 0 0 6px rgba(139,92,246,0.5); } 100% { box-shadow: none; } }
+    @keyframes flash-prev { 0% { box-shadow: 0 0 0 6px rgba(34,211,238,0.5); }  100% { box-shadow: none; } }
+    .btn-next.flash { animation: flash-next 0.45s ease-out; }
+    .btn-prev.flash { animation: flash-prev 0.45s ease-out; }
+
+    /* ═══ Secondary ═══ */
+    .sec-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 10px; margin-bottom: 16px;
+    }
+    .sec-btn {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px; border-radius: 14px;
+      border: 1px solid var(--border); background: var(--card);
+      color: var(--text2); font-family: 'Inter', sans-serif;
+      font-size: 0.82rem; font-weight: 600; cursor: pointer;
+      transition: all 0.2s;
+    }
+    .sec-btn:hover { background: rgba(255,255,255,0.05); transform: translateY(-1px); }
+    .sec-btn:active { transform: scale(0.97); }
+    .sec-btn.s-start:hover { box-shadow: 0 4px 20px rgba(52,211,153,0.15); border-color: rgba(52,211,153,0.3); color: var(--emerald); }
+    .sec-btn.s-end:hover   { box-shadow: 0 4px 20px rgba(251,113,133,0.15); border-color: rgba(251,113,133,0.3); color: var(--rose); }
+
+    /* ═══ Go To ═══ */
+    .goto-bar {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 14px 20px;
+      display: flex; align-items: center; gap: 12px;
+      margin-bottom: 24px;
+    }
+    .goto-bar label { font-size: 0.82rem; font-weight: 600; color: var(--muted); white-space: nowrap; }
+    .goto-input {
+      flex: 1; background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+      border-radius: 10px; color: var(--text); font-family: 'Inter', sans-serif;
+      font-size: 0.9rem; padding: 10px 14px; outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .goto-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(139,92,246,0.12); }
+    .goto-input::-webkit-inner-spin-button { opacity: 0; }
+    .goto-go {
+      background: linear-gradient(135deg, var(--accent), #6d28d9);
+      color: #fff; border: none; border-radius: 10px; padding: 10px 20px;
+      font-family: 'Inter', sans-serif; font-size: 0.85rem; font-weight: 700;
+      cursor: pointer; transition: all 0.2s;
+      box-shadow: 0 4px 16px rgba(139,92,246,0.25);
+    }
+    .goto-go:hover { transform: translateY(-1px); box-shadow: 0 6px 24px rgba(139,92,246,0.4); }
+    .goto-go:active { transform: scale(0.97); }
+
+    /* ═══ Key Log Panel ═══ */
+    .log-panel {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 20px; overflow: hidden; margin-bottom: 24px;
+    }
+    .log-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 22px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255,255,255,0.015);
+    }
+    .log-head h2 {
+      font-size: 0.92rem; font-weight: 700;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .live-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 8px rgba(34,211,238,0.5);
+      animation: pulse-dot 2s infinite;
+    }
+    .log-btns { display: flex; gap: 6px; }
+    .log-b {
+      background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+      color: var(--muted); border-radius: 8px; padding: 5px 12px;
+      font-size: 0.73rem; font-weight: 600; cursor: pointer;
+      font-family: 'Inter', sans-serif; transition: all 0.2s;
+    }
+    .log-b:hover { background: rgba(255,255,255,0.09); color: var(--text); }
+
+    /* Stats Row */
+    .stats-row {
+      display: flex; border-bottom: 1px solid var(--border);
+    }
+    .stat {
+      flex: 1; padding: 14px 22px;
+      border-right: 1px solid var(--border);
+      display: flex; flex-direction: column;
+    }
+    .stat:last-child { border-right: none; }
+    .stat .sv { font-size: 1.5rem; font-weight: 800; }
+    .stat .sl { font-size: 0.7rem; color: var(--muted); margin-top: 2px; font-weight: 500; }
+    .stat .sv.c-next { color: var(--accent-l); }
+    .stat .sv.c-prev { color: var(--cyan); }
+    .stat .sv.c-time { color: var(--emerald); font-size: 0.88rem; margin-top: 4px; }
+
+    /* Log Lines */
+    #logArea {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem; color: var(--muted);
+      padding: 14px 18px;
+      height: 260px; overflow-y: auto;
+      line-height: 1.75;
+      scrollbar-width: thin; scrollbar-color: var(--border) transparent;
+    }
+    #logArea::-webkit-scrollbar { width: 6px; }
+    #logArea::-webkit-scrollbar-track { background: transparent; }
+    #logArea::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
+
+    .ll { border-bottom: 1px solid rgba(255,255,255,0.025); padding: 1px 0; }
+    .ll.a-next { color: var(--accent-l); }
+    .ll.a-prev { color: var(--cyan); }
+    .ll.a-sep  { color: rgba(255,255,255,0.12); }
+    .ll.a-dbl  { color: var(--amber); }
+    .no-data   { color: var(--muted); font-style: italic; }
+
+    /* ═══ Click Precision Panel ═══ */
+    .precision-panel {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 20px; overflow: hidden; margin-bottom: 24px;
+    }
+    .precision-head {
+      padding: 16px 22px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255,255,255,0.015);
+    }
+    .precision-head h2 {
+      font-size: 0.92rem; font-weight: 700;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .precision-body { padding: 20px 22px; }
+
+    .precision-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 14px; margin-bottom: 18px;
+    }
+    .p-metric {
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px;
+      text-align: center;
+    }
+    .p-metric .pm-val { font-size: 1.8rem; font-weight: 800; }
+    .p-metric .pm-unit { font-size: 0.7rem; color: var(--muted); }
+    .p-metric .pm-lbl { font-size: 0.72rem; color: var(--muted); margin-top: 6px; font-weight: 500; }
+
+    .timeline-label { font-size: 0.78rem; color: var(--muted); font-weight: 600; margin-bottom: 10px; }
+    .timeline {
+      display: flex; gap: 3px; align-items: flex-end;
+      height: 60px; padding: 0 2px;
+    }
+    .t-bar {
+      flex: 1; min-width: 4px; max-width: 14px;
+      background: var(--accent);
+      border-radius: 3px 3px 0 0;
+      transition: height 0.3s ease, background 0.3s;
+      position: relative;
+    }
+    .t-bar.prev { background: var(--cyan); }
+    .t-bar:hover { opacity: 0.8; }
+    .t-bar:hover::after {
+      content: attr(data-tooltip);
+      position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%);
+      background: var(--card-hi); color: var(--text); font-size: 0.65rem;
+      padding: 3px 6px; border-radius: 4px; white-space: nowrap;
+      border: 1px solid var(--border);
+    }
+
+    /* ═══ Keyboard Hints ═══ */
+    .kbd-bar {
+      background: rgba(255,255,255,0.015); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px 18px;
+      display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: center;
+    }
+    .kh { display: flex; align-items: center; gap: 7px; font-size: 0.77rem; color: var(--muted); }
+    kbd {
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 6px; padding: 2px 8px; font-size: 0.72rem;
+      font-family: 'JetBrains Mono', monospace; color: var(--text2);
+    }
+
+    /* ═══ Toast ═══ */
+    #toast {
+      position: fixed; bottom: 32px; left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 12px 20px;
+      font-size: 0.84rem; font-weight: 600;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.04);
+      backdrop-filter: blur(16px);
+      opacity: 0; z-index: 999;
+      transition: transform 0.35s cubic-bezier(0.25,0.8,0.25,1), opacity 0.35s;
+      max-width: 380px; text-align: center;
+    }
+    #toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+    #toast.ok   { border-color: rgba(52,211,153,0.4); }
+    #toast.err  { border-color: rgba(251,113,133,0.4); color: var(--rose); }
+
+    /* ═══ Ripple ═══ */
+    .ripple {
+      position: absolute; border-radius: 50%;
+      transform: scale(0); animation: rip 0.55s linear;
+      background: rgba(255,255,255,0.08); pointer-events: none;
+    }
+    @keyframes rip { to { transform: scale(4); opacity: 0; } }
+
+    /* ═══ Responsive ═══ */
+    @media (max-width: 640px) {
+      .btn-grid { gap: 10px; }
+      .big-btn { padding: 28px 14px; }
+      .big-btn .b-icon { font-size: 2.4rem; }
+      .sec-grid { grid-template-columns: 1fr; }
+      .precision-grid { grid-template-columns: 1fr; }
+      .slide-current { font-size: 2.2rem; }
+      .stats-row { flex-wrap: wrap; }
+      .stat { min-width: 50%; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ambient"></div>
+
+  <div class="app">
+
+    <!-- ═══ Header ═══ -->
+    <header>
+      <div class="logo">
+        <div class="logo-icon">🎧</div>
+        <div>
+          <div class="brand">Auto<span>PPT</span></div>
+          <div class="brand-sub">Bluetooth Earbud Controller</div>
+        </div>
+      </div>
+      <div class="badges">
+        <div class="badge" id="pptBadge">
+          <div class="badge-dot"></div>
+          <span id="pptBadgeText">Connecting…</span>
+        </div>
+        <div class="badge" id="earbudBadge">
+          <div class="badge-dot"></div>
+          <span id="earbudBadgeText">Earbud: Off</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ═══ Guide Card ═══ -->
+    <div class="guide-card">
+      <div class="guide-icon">🎧</div>
+      <div class="guide-body">
+        <h3>Earbud Controls — Run <code>earbud_controller.py</code> in a separate terminal</h3>
+        <div class="guide-pills">
+          <div class="pill p-next">☝️ Single Click → Next Slide</div>
+          <div class="pill p-prev">✌️ Double Click → Previous Slide</div>
+          <div class="pill">⏭ Next Track → Next</div>
+          <div class="pill">⏮ Prev Track → Previous</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ Demo Banner ═══ -->
+    <div class="demo-bar" id="demoBanner">
+      ⚠️ <strong>Demo Mode</strong> — Install <code>pywin32</code> and open PowerPoint to control real slides.
+    </div>
+
+    <!-- ═══ Presentation Info ═══ -->
+    <div class="pres-card">
+      <div>
+        <div class="pres-name" id="presName">No presentation open</div>
+        <div class="pres-sub" id="presSub">Open PowerPoint and start a slideshow (F5)</div>
+      </div>
+      <div class="slide-num">
+        <div class="slide-current" id="curSlide">—</div>
+        <div class="slide-total" id="totSlide">of — slides</div>
+      </div>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress-track">
+      <div class="progress-fill" id="progressBar"></div>
+    </div>
+
+    <!-- Slide Strip -->
+    <div class="slide-strip" id="slideStrip"></div>
+
+    <!-- ═══ Main Buttons ═══ -->
+    <div class="btn-grid">
+      <button class="big-btn btn-prev" id="btnPrev" onclick="prevSlide()" aria-label="Previous Slide">
+        <span class="b-kbd">← / Backspace</span>
+        <span class="b-icon">◀</span>
+        <span>Previous</span>
+        <span class="b-sub">Go back one slide</span>
+        <span class="b-earbud">🎧🎧 Double click</span>
+      </button>
+      <button class="big-btn btn-next" id="btnNext" onclick="nextSlide()" aria-label="Next Slide">
+        <span class="b-kbd">→ / Space</span>
+        <span class="b-icon">▶</span>
+        <span>Next</span>
+        <span class="b-sub">Advance one slide</span>
+        <span class="b-earbud">🎧 Single click</span>
+      </button>
+    </div>
+
+    <!-- ═══ Secondary ═══ -->
+    <div class="sec-grid">
+      <button class="sec-btn s-start" onclick="startShow()" aria-label="Start">▶️ Start Show</button>
+      <button class="sec-btn" onclick="gotoNum(1)" aria-label="First">⏮️ First</button>
+      <button class="sec-btn s-end" onclick="endShow()" aria-label="End">⏹️ End Show</button>
+    </div>
+
+    <!-- ═══ Go To ═══ -->
+    <div class="goto-bar">
+      <label for="gotoInput">Go to slide</label>
+      <input type="number" id="gotoInput" class="goto-input" min="1" placeholder="Slide number…" />
+      <button class="goto-go" onclick="gotoSlide()" aria-label="Go">Go →</button>
+    </div>
+
+    <!-- ═══ Click Precision Panel ═══ -->
+    <div class="precision-panel" id="precisionPanel">
+      <div class="precision-head">
+        <h2>⚡ Click Precision Analytics</h2>
+      </div>
+      <div class="precision-body">
+        <div class="precision-grid">
+          <div class="p-metric">
+            <div class="pm-val c-next" id="pmTotal" style="color:var(--text)">0</div>
+            <div class="pm-unit">total</div>
+            <div class="pm-lbl">Total Clicks</div>
+          </div>
+          <div class="p-metric">
+            <div class="pm-val" id="pmThreshold" style="color:var(--amber)">400</div>
+            <div class="pm-unit">ms</div>
+            <div class="pm-lbl">Double-Click Window</div>
+          </div>
+          <div class="p-metric">
+            <div class="pm-val" id="pmDebounce" style="color:var(--emerald)">80</div>
+            <div class="pm-unit">ms</div>
+            <div class="pm-lbl">Debounce Time</div>
+          </div>
+        </div>
+        <div class="timeline-label">Recent Actions Timeline</div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </div>
+
+    <!-- ═══ Key Log ═══ -->
+    <div class="log-panel">
+      <div class="log-head">
+        <h2><div class="live-dot"></div> Earbud Key Log — Live</h2>
+        <div class="log-btns">
+          <button class="log-b" onclick="clearLog()">Clear</button>
+          <button class="log-b" onclick="fetchLog()">Refresh</button>
+        </div>
+      </div>
+      <div class="stats-row">
+        <div class="stat">
+          <div class="sv c-next" id="sNext">0</div>
+          <div class="sl">Next Slide Actions</div>
+        </div>
+        <div class="stat">
+          <div class="sv c-prev" id="sPrev">0</div>
+          <div class="sl">Prev Slide Actions</div>
+        </div>
+        <div class="stat">
+          <div class="sv c-time" id="sLast">—</div>
+          <div class="sl">Last Action</div>
+        </div>
+      </div>
+      <div id="logArea"><span class="no-data">Run earbud_controller.py to see live key events here…</span></div>
+    </div>
+
+    <!-- ═══ Kbd Hints ═══ -->
+    <div class="kbd-bar">
+      <div class="kh"><kbd>→</kbd> or <kbd>Space</kbd> Next slide</div>
+      <div class="kh"><kbd>←</kbd> or <kbd>Backspace</kbd> Prev slide</div>
+      <div class="kh"><kbd>F5</kbd> Start show</div>
+      <div class="kh"><kbd>Esc</kbd> End show</div>
+      <div class="kh"><kbd>Enter</kbd> Go to slide</div>
+    </div>
+
+  </div>
+
+  <div id="toast" role="alert"></div>
+
+  <script>
+    // ═══════════════════════════════════════════════════════
+    //   CONSTANTS
+    // ═══════════════════════════════════════════════════════
+    const API = `${location.protocol}//${location.hostname}:5000/api`;
+    let S = { cur: 0, total: 0, connected: false, demo: false };
+    let logCount = 0;
+    let tTimer = null;
+
+    // Track earbud events for timeline
+    let eventHistory = []; // [{type:'next'|'prev', ts: ms}]
+
+    // ═══════════════════════════════════════════════════════
+    //   STATUS POLLING
+    // ═══════════════════════════════════════════════════════
+    async function fetchStatus() {
+      try {
+        const r = await fetch(`${API}/status`, { signal: AbortSignal.timeout(3000) });
+        const d = await r.json();
+        renderStatus(d);
+      } catch { setOffline(); }
+    }
+
+    function renderStatus(d) {
+      const badge = document.getElementById('pptBadge');
+      const bText = document.getElementById('pptBadgeText');
+      const pName = document.getElementById('presName');
+      const pSub  = document.getElementById('presSub');
+      const cur   = document.getElementById('curSlide');
+      const tot   = document.getElementById('totSlide');
+      const prog  = document.getElementById('progressBar');
+      const demo  = document.getElementById('demoBanner');
+
+      S.demo = !!d.demo_mode;
+      demo.classList.toggle('show', S.demo);
+
+      if (d.demo_mode) {
+        badge.className = 'badge warn';
+        bText.textContent = 'Demo Mode';
+        pName.textContent = d.presentation_name || 'Demo Presentation.pptx';
+        pSub.textContent  = 'Install pywin32 to control real PowerPoint';
+        S.cur   = d.current_slide || 1;
+        S.total = d.total_slides  || 10;
+      } else if (d.connected) {
+        badge.className = 'badge ok';
+        bText.textContent = d.slideshow_active ? 'Slideshow Active' : 'Connected';
+        pName.textContent = d.presentation_name || 'Untitled';
+        pSub.textContent  = d.slideshow_active ? 'Slideshow running' : d.message;
+        S.cur   = d.current_slide || 0;
+        S.total = d.total_slides  || 0;
+        S.connected = true;
+      } else {
+        badge.className = 'badge err';
+        bText.textContent = 'Not Connected';
+        pName.textContent = 'PowerPoint not detected';
+        pSub.textContent  = d.message || 'Open PowerPoint and start a slideshow';
+        S.cur = 0; S.total = 0;
+        S.connected = false;
+      }
+
+      cur.textContent = S.cur || '—';
+      tot.textContent = S.total ? `of ${S.total} slides` : 'of — slides';
+      prog.style.width = S.total > 0 ? `${(S.cur / S.total) * 100}%` : '0%';
+      buildStrip(S.total, S.cur);
+    }
+
+    function setOffline() {
+      document.getElementById('pptBadge').className = 'badge err';
+      document.getElementById('pptBadgeText').textContent = 'Server Offline';
+      document.getElementById('presName').textContent = 'Cannot reach server';
+      document.getElementById('presSub').textContent = 'Run: python server.py';
+    }
+
+    // ═══════════════════════════════════════════════════════
+    //   EARBUD STATUS + LOG
+    // ═══════════════════════════════════════════════════════
+    let prevActionCount = 0;
+
+    async function fetchEarbudStatus() {
+      try {
+        const r = await fetch(`${API}/earbud_status`, { signal: AbortSignal.timeout(2000) });
+        const d = await r.json();
+        const badge = document.getElementById('earbudBadge');
+        const text  = document.getElementById('earbudBadgeText');
+
+        if (d.running) {
+          badge.className = 'badge on';
+          text.textContent = 'Earbud: Active';
+        } else {
+          badge.className = 'badge';
+          text.textContent = 'Earbud: Off';
+        }
+
+        const nextVal = d.total_next || 0;
+        const prevVal = d.total_prev || 0;
+
+        document.getElementById('sNext').textContent = nextVal;
+        document.getElementById('sPrev').textContent = prevVal;
+        document.getElementById('sLast').textContent = d.last_action || '—';
+
+        // Update precision panel
+        document.getElementById('pmTotal').textContent = nextVal + prevVal;
+        if (d.double_click_ms) document.getElementById('pmThreshold').textContent = d.double_click_ms;
+        if (d.debounce_ms)     document.getElementById('pmDebounce').textContent  = d.debounce_ms;
+
+        // Flash buttons on new actions
+        const newCount = nextVal + prevVal;
+        if (newCount > prevActionCount && prevActionCount > 0) {
+          if (d.last_action && d.last_action.includes('NEXT'))     flashBtn('btnNext');
+          if (d.last_action && d.last_action.includes('PREVIOUS')) flashBtn('btnPrev');
+          // Trigger status refresh for slide position
+          fetchStatus();
+        }
+        prevActionCount = newCount;
+
+        // Build timeline from recent_events
+        if (d.recent_events && d.recent_events.length > 0) {
+          buildTimeline(d.recent_events);
+        }
+
+      } catch {
+        document.getElementById('earbudBadge').className = 'badge';
+        document.getElementById('earbudBadgeText').textContent = 'Earbud: Off';
+      }
+    }
+
+    async function fetchLog() {
+      try {
+        const r = await fetch(`${API}/keylog?lines=80`);
+        const d = await r.json();
+        if (d.total === logCount && d.total > 0) return;
+        logCount = d.total;
+
+        const area = document.getElementById('logArea');
+        if (!d.lines || d.lines.length === 0) {
+          area.innerHTML = '<span class="no-data">No key events yet. Run earbud_controller.py and press earbud button.</span>';
+          return;
+        }
+        area.innerHTML = d.lines.map(line => {
+          let c = 'll';
+          if (line.includes('NEXT SLIDE'))       c += ' a-next';
+          else if (line.includes('PREVIOUS'))     c += ' a-prev';
+          else if (line.includes('==='))          c += ' a-sep';
+          else if (line.includes('Double click')) c += ' a-dbl';
+          return `<div class="${c}">${esc(line)}</div>`;
+        }).join('');
+        area.scrollTop = area.scrollHeight;
+      } catch { /* offline */ }
+    }
+
+    async function clearLog() {
+      try {
+        await fetch(`${API}/keylog/clear`, { method: 'POST' });
+        logCount = 0;
+        document.getElementById('logArea').innerHTML = '<span class="no-data">Log cleared.</span>';
+        toast('Log cleared', 'ok');
+      } catch { toast('Server unreachable', 'err'); }
+    }
+
+    function esc(s) {
+      return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    // ═══════════════════════════════════════════════════════
+    //   TIMELINE VISUALIZATION
+    // ═══════════════════════════════════════════════════════
+    function buildTimeline(events) {
+      const area = document.getElementById('timeline');
+      // Filter to action events only
+      const actions = events.filter(e => e.type === 'next' || e.type === 'prev');
+      if (actions.length === 0) {
+        area.innerHTML = '<span class="no-data" style="font-size:0.72rem;">No actions yet</span>';
+        return;
+      }
+
+      const last20 = actions.slice(-20);
+      area.innerHTML = last20.map((e, i) => {
+        const isNext = e.type === 'next';
+        const height = 20 + Math.random() * 38; // Visual variety
+        const cls = isNext ? '' : 'prev';
+        const label = isNext ? '▶ Next' : '◀ Prev';
+        const t = e.timestamp || '';
+        return `<div class="t-bar ${cls}" style="height:${height}px" data-tooltip="${label} ${t}" title="${label} at ${t}"></div>`;
+      }).join('');
+    }
+
+    // ═══════════════════════════════════════════════════════
+    //   SLIDE STRIP
+    // ═══════════════════════════════════════════════════════
+    function buildStrip(total, current) {
+      const strip = document.getElementById('slideStrip');
+      if (total === 0) { strip.innerHTML = ''; return; }
+      if (strip.children.length !== total) {
+        strip.innerHTML = '';
+        for (let i = 1; i <= total; i++) {
+          const d = document.createElement('div');
+          d.className = 's-thumb' + (i === current ? ' active' : '');
+          d.textContent = i;
+          d.onclick = () => gotoNum(i);
+          strip.appendChild(d);
+        }
+      } else {
+        Array.from(strip.children).forEach((t, idx) =>
+          t.classList.toggle('active', idx + 1 === current)
+        );
+      }
+      const a = strip.querySelector('.active');
+      if (a) a.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    // ═══════════════════════════════════════════════════════
+    //   FLASH BUTTONS
+    // ═══════════════════════════════════════════════════════
+    function flashBtn(id) {
+      const b = document.getElementById(id);
+      b.classList.remove('flash');
+      requestAnimationFrame(() => {
+        b.classList.add('flash');
+        setTimeout(() => b.classList.remove('flash'), 450);
+      });
+    }
+
+    // ═══════════════════════════════════════════════════════
+    //   API ACTIONS
+    // ═══════════════════════════════════════════════════════
+    async function nextSlide() {
+      ripple(document.getElementById('btnNext'));
+      flashBtn('btnNext');
+      try {
+        const r = await fetch(`${API}/next`, { method: 'POST' });
+        const d = await r.json();
+        if (d.success) {
+          if (d.current_slide) { S.cur = d.current_slide; renderLocalSlide(); }
+          setTimeout(fetchStatus, 300);
+        } else { toast(d.message, 'err'); }
+      } catch { toast('Server unreachable', 'err'); }
+    }
+
+    async function prevSlide() {
+      ripple(document.getElementById('btnPrev'));
+      flashBtn('btnPrev');
+      try {
+        const r = await fetch(`${API}/previous`, { method: 'POST' });
+        const d = await r.json();
+        if (d.success) {
+          if (d.current_slide) { S.cur = d.current_slide; renderLocalSlide(); }
+          setTimeout(fetchStatus, 300);
+        } else { toast(d.message, 'err'); }
+      } catch { toast('Server unreachable', 'err'); }
+    }
+
+    function renderLocalSlide() {
+      document.getElementById('curSlide').textContent = S.cur || '—';
+      const pct = S.total > 0 ? (S.cur / S.total) * 100 : 0;
+      document.getElementById('progressBar').style.width = `${pct}%`;
+      buildStrip(S.total, S.cur);
+    }
+
+    async function startShow() {
+      try {
+        const r = await fetch(`${API}/start`, { method: 'POST' });
+        const d = await r.json();
+        toast(d.success ? 'Slideshow started!' : d.message, d.success ? 'ok' : 'err');
+        if (d.success) setTimeout(fetchStatus, 800);
+      } catch { toast('Server unreachable', 'err'); }
+    }
+
+    async function endShow() {
+      try {
+        const r = await fetch(`${API}/end`, { method: 'POST' });
+        const d = await r.json();
+        toast(d.success ? 'Slideshow ended.' : d.message, d.success ? 'ok' : 'err');
+        if (d.success) setTimeout(fetchStatus, 800);
+      } catch { toast('Server unreachable', 'err'); }
+    }
+
+    async function gotoSlide() {
+      const n = parseInt(document.getElementById('gotoInput').value);
+      if (!n || n < 1) { toast('Enter a valid slide number', 'err'); return; }
+      await gotoNum(n);
+      document.getElementById('gotoInput').value = '';
+    }
+
+    async function gotoNum(n) {
+      try {
+        const r = await fetch(`${API}/goto/${n}`, { method: 'POST' });
+        const d = await r.json();
+        if (d.success) {
+          toast(`Jumped to slide ${n}`, 'ok');
+          S.cur = n; renderLocalSlide();
+          setTimeout(fetchStatus, 400);
+        } else { toast(d.message, 'err'); }
+      } catch { toast('Server unreachable', 'err'); }
+    }
+
+    // ═══════════════════════════════════════════════════════
+    //   RIPPLE
+    // ═══════════════════════════════════════════════════════
+    function ripple(btn) {
+      const r = document.createElement('span');
+      r.classList.add('ripple');
+      const rect = btn.getBoundingClientRect();
+      const sz   = Math.max(rect.width, rect.height) * 2;
+      r.style.cssText = `width:${sz}px;height:${sz}px;left:${rect.width/2-sz/2}px;top:${rect.height/2-sz/2}px`;
+      btn.appendChild(r);
+      r.addEventListener('animationend', () => r.remove());
+    }
+
+    document.querySelectorAll('.big-btn, .sec-btn, .goto-go').forEach(btn => {
+      btn.addEventListener('pointerdown', e => {
+        const r = document.createElement('span');
+        r.classList.add('ripple');
+        const rect = btn.getBoundingClientRect();
+        const sz   = Math.max(rect.width, rect.height) * 2;
+        r.style.cssText = `width:${sz}px;height:${sz}px;left:${e.clientX-rect.left-sz/2}px;top:${e.clientY-rect.top-sz/2}px`;
+        btn.appendChild(r);
+        r.addEventListener('animationend', () => r.remove());
+      });
+    });
+
+    // ═══════════════════════════════════════════════════════
+    //   TOAST
+    // ═══════════════════════════════════════════════════════
+    function toast(msg, type = '') {
+      const t = document.getElementById('toast');
+      const icon = type === 'ok' ? '✅ ' : type === 'err' ? '❌ ' : 'ℹ️ ';
+      t.innerHTML = icon + msg;
+      t.className = 'show ' + type;
+      clearTimeout(tTimer);
+      tTimer = setTimeout(() => t.classList.remove('show'), 2800);
+    }
+
+    // ═══════════════════════════════════════════════════════
+    //   KEYBOARD
+    // ═══════════════════════════════════════════════════════
+    document.addEventListener('keydown', e => {
+      if (document.activeElement.tagName === 'INPUT') {
+        if (e.key === 'Enter') gotoSlide();
+        return;
+      }
+      if (e.key === 'ArrowRight' || e.key === ' ')                       { e.preventDefault(); nextSlide(); }
+      else if (e.key === 'ArrowLeft' || e.key === 'Backspace')           { e.preventDefault(); prevSlide(); }
+      else if (e.key === 'F5')                                           { e.preventDefault(); startShow(); }
+      else if (e.key === 'Escape')                                       { e.preventDefault(); endShow(); }
+    });
+
+    // ═══════════════════════════════════════════════════════
+    //   POLLING
+    // ═══════════════════════════════════════════════════════
+    fetchStatus();
+    fetchEarbudStatus();
+    fetchLog();
+
+    setInterval(fetchStatus, 2000);
+    setInterval(fetchEarbudStatus, 1500);
+    setInterval(fetchLog, 1200);
+  </script>
+</body>
+</html>
